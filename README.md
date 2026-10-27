@@ -1,4 +1,16 @@
-# متجر زهور اللوتس (Lotus Flowers EG) 🌸
+# متجر زهور اللوتس | Lotus Flowers EG 🌸
+
+[![Live Demo](https://img.shields.io/badge/Demo-Live_on_Vercel-black?style=flat-square&logo=vercel&logoColor=white)](https://lotus-flowers-store-8f9bus0ec-hossam17.vercel.app)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
+[![Database](https://img.shields.io/badge/Database-Supabase_PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
+[![Styling](https://img.shields.io/badge/CSS3-Luxury_Gold_%26_Dark-1572B6?style=flat-square&logo=css3&logoColor=white)](#)
+[![Platform](https://img.shields.io/badge/Platform-E--Commerce_%26_Admin_CMS-purple?style=flat-square)](#)
+[![Payment](https://img.shields.io/badge/Payment-Vodafone_Cash-E60000?style=flat-square&logo=vodafone&logoColor=white)](#)
+
+> **Lotus Flowers EG** is a premier luxury floral & gift e-commerce web platform inspired by the Floward customer experience, complete with an end-to-end Admin CMS dashboard, real-time Supabase cloud sync, interactive magazine layout, smart gift finder, and 5-stage order tracking.
+
+---
+
 ### منصة تجارة إلكترونية فاخرة مستوحاة من معايير فلاورد (Floward) مع لوحة تحكم كاملة وربط سحابي
 
 منصة متجر زهور وهدايا متكاملة مبنية خصيصاً لمتجر **زهور اللوتس (Lotus Flowers EG)** (3 شارع سعيد ذو الفقار، المنيل، القاهرة | هاتف وواتساب: `01105746118`)، مدمجة ببيانات وصور المتجر الحقيقية المستخرجة من حسابي إنستغرام وفيسبوك، وقاعدة بيانات سحابية Supabase، ونشر على Vercel وGitHub.
